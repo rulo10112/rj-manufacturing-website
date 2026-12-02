@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="RJ Manufacturing is a CNC machine shop in Port Richey, Florida. Call to discuss your machining project.">
+<title>RJ Manufacturing | CNC Machine Shop | Port Richey, FL</title>
+<style>
+:root{--bg:#0b1118;--panel:#111c27;--panel2:#172431;--white:#f4f7fa;--muted:#a9b6c2;--blue:#56b4e8;--blue2:#1685c5;--line:#293846;--steel:#d5e0e8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,Arial,sans-serif}a{color:inherit}.wrap{width:min(1160px,calc(100% - 48px));margin:auto}
+.top{background:#070c11;border-bottom:1px solid #1e2b37;color:#c0ccd6;font-size:12px;letter-spacing:.1em;text-transform:uppercase;padding:10px 0}.top .wrap{display:flex;justify-content:space-between;gap:16px}
+header{position:sticky;top:0;z-index:20;background:rgba(11,17,24,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.logo{display:flex;align-items:center;gap:13px;text-decoration:none}.mark{width:43px;height:43px;border:1px solid var(--blue);display:grid;place-items:center;color:var(--blue);font-weight:900;font-size:18px;transform:skew(-7deg)}.logo b{font-size:16px;letter-spacing:.09em}.logo small{display:block;color:var(--muted);font-size:9px;letter-spacing:.23em;margin-top:5px;font-weight:600}.links{display:flex;align-items:center;gap:28px;font-size:13px;color:#d0d9e0}.links a{text-decoration:none}.links a:hover{color:var(--blue)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 19px;background:var(--blue);color:#07121b;text-decoration:none;text-transform:uppercase;font-size:11px;font-weight:800;letter-spacing:.1em;border:1px solid var(--blue);transition:.2s}.btn:hover{background:#8bd2f6;transform:translateY(-2px)}.btn.outline{background:transparent;color:var(--white);border-color:#627484}.btn.outline:hover{border-color:var(--blue);color:var(--blue)}
+.hero{position:relative;overflow:hidden;background:linear-gradient(105deg,#0b1118 0%,#101c28 60%,#152b3a 100%);border-bottom:1px solid var(--line)}
+.hero:before{content:"";position:absolute;width:650px;height:650px;border:1px solid #6eb9df18;border-radius:50%;right:-170px;top:-240px;box-shadow:0 0 0 55px #6eb9df08,0 0 0 110px #6eb9df06}
+.hero-grid{position:relative;min-height:600px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:55px;padding-top:65px;padding-bottom:65px}
+.kicker{display:flex;align-items:center;gap:11px;color:var(--blue);font-size:11px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}.kicker:before{content:"";width:30px;height:2px;background:var(--blue)}
+h1{font-size:clamp(43px,6vw,76px);line-height:.99;letter-spacing:-.055em;margin:23px 0 20px;max-width:650px}h1 span{color:var(--blue)}.hero p{color:var(--muted);font-size:16px;line-height:1.8;max-width:530px;margin:0 0 30px}.actions{display:flex;flex-wrap:wrap;gap:12px}
+.machine-visual{height:390px;position:relative;background:linear-gradient(145deg,#1b2c3a,#0b1219);border:1px solid #3b5364;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.machine-visual:before{content:"";position:absolute;inset:18px;border:1px solid #6bbce433}
+.blueprint{position:absolute;inset:0;background-image:linear-gradient(#8bc7e20d 1px,transparent 1px),linear-gradient(90deg,#8bc7e20d 1px,transparent 1px);background-size:28px 28px}
+.cnc{position:relative;width:72%;height:62%;border:2px solid #8499a8;background:linear-gradient(145deg,#718492,#273744 45%,#111c25);box-shadow:18px 22px 35px #0009;clip-path:polygon(8% 0,92% 0,100% 12%,100% 100%,0 100%,0 12%)}
+.cnc:before{content:"";position:absolute;left:12%;right:12%;top:13%;height:48%;background:linear-gradient(135deg,#14212b,#293e4d);border:2px solid #91a8b8}
+.cnc:after{content:"";position:absolute;left:44%;top:18%;height:39%;width:12%;background:linear-gradient(90deg,#9baab3,#26343e);border:1px solid #c2d1da}
+.table{position:absolute;left:25%;right:25%;bottom:20%;height:12%;background:linear-gradient(#b7c4cb,#536875);border:1px solid #d2dce1}
+.glow{position:absolute;width:110px;height:110px;border-radius:50%;background:#40a8df24;filter:blur(25px);right:17%;bottom:18%}
+.visual-label{position:absolute;bottom:28px;left:28px;color:#d6e4ed;font:10px monospace;letter-spacing:.2em}.visual-label b{color:var(--blue);font-weight:400}
+.rating{display:flex;align-items:center;gap:12px;margin-top:28px;color:var(--muted);font-size:12px}.stars{color:#f4bd4f;letter-spacing:3px;font-size:14px}.rating strong{color:var(--white)}
+.strip{background:#101923;border-bottom:1px solid var(--line)}.strip-grid{display:grid;grid-template-columns:repeat(3,1fr)}.strip-item{padding:24px 25px;border-right:1px solid var(--line)}.strip-item:first-child{border-left:1px solid var(--line)}.strip-item b{display:block;font-size:13px;letter-spacing:.04em}.strip-item span{display:block;color:var(--muted);font-size:11px;margin-top:6px}
+section.content{padding:95px 0}.section-title{max-width:680px;margin-bottom:45px}.section-title h2{font-size:clamp(32px,4vw,49px);letter-spacing:-.04em;margin:15px 0}.section-title p{color:var(--muted);font-size:15px;line-height:1.8;margin:0}
+.cap-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.cap{background:var(--panel);border:1px solid var(--line);padding:28px;min-height:205px}.cap .num{font:12px monospace;color:var(--blue);letter-spacing:.1em}.cap h3{font-size:19px;margin:24px 0 10px}.cap p{font-size:13px;line-height:1.7;color:var(--muted);margin:0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.quality-panel{min-height:360px;background:linear-gradient(145deg,#152635,#0d151e);border:1px solid #31495a;padding:38px;position:relative;overflow:hidden}.quality-panel:after{content:"RJ";position:absolute;right:-12px;bottom:-65px;font-size:230px;font-weight:900;color:#ffffff08;letter-spacing:-.1em}.quality-panel .big{font-size:clamp(65px,9vw,110px);font-weight:800;letter-spacing:-.08em;color:var(--blue);line-height:1}.quality-panel p{color:#d1dce4;max-width:250px;font-size:13px;line-height:1.7}.quote{border-left:2px solid var(--blue);padding-left:18px;color:#dbe4ea;font:italic 18px/1.6 Georgia,serif;margin:25px 0 0}.quote small{display:block;font:11px Arial,sans-serif;color:var(--muted);margin-top:9px}
+.info{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.contact-card{background:#0b121a;border:1px solid var(--line);padding:30px}.contact-row{padding:17px 0;border-bottom:1px solid var(--line);font-size:14px}.contact-row:last-child{border:0}.contact-row small{display:block;color:var(--blue);font-size:10px;font-weight:800;letter-spacing:.15em;text-transform:uppercase;margin-bottom:8px}.contact-row a{text-decoration:none}.contact-row a:hover{color:var(--blue)}
+footer{padding:27px 0;color:#8999a6;font-size:11px}footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}footer b{color:#dce5eb;letter-spacing:.1em}
+@media(max-width:800px){.links a:not(.btn){display:none}.hero-grid{grid-template-columns:1fr;padding-top:65px;padding-bottom:50px;gap:35px}.machine-visual{height:300px}.cap-grid{grid-template-columns:1fr 1fr}.split,.info-grid{grid-template-columns:1fr;gap:35px}.strip-grid{grid-template-columns:1fr}.strip-item{border-left:1px solid var(--line);border-bottom:1px solid var(--line)}section.content{padding:70px 0}}
+@media(max-width:500px){.wrap{width:min(100% - 34px,1160px)}.cap-grid{grid-template-columns:1fr}.top .wrap span:last-child{display:none}nav{height:68px}.logo b{font-size:13px}.btn{padding:13px 14px}.hero p{font-size:14px}}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><span>Precision-minded manufacturing · Port Richey, Florida</span><span>Call the shop: (813) 477-0947</span></div></div>
+<header><nav class="wrap">
+<a class="logo" href="#home"><span class="mark">RJ</span><span><b>RJ MANUFACTURING</b><small>CNC MACHINE SHOP</small></span></a>
+<div class="links"><a href="#services">Machining</a><a href="#about">About</a><a href="#contact">Contact</a><a class="btn" href="tel:+18134770947">Call the shop ↗</a></div>
+</nav></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div>
+<div class="kicker">CNC machine shop · Port Richey, FL</div>
+<h1>Precision starts with the <span>details.</span></h1>
+<p>Looking for a machining partner for your next project? Connect with RJ Manufacturing in Port Richey to discuss your part, requirements, and next steps.</p>
+<div class="actions"><a class="btn" href="tel:+18134770947">Discuss a project ↗</a><a class="btn outline" href="#contact">Shop information</a></div>
+<div class="rating"><span class="stars">★★★★★</span><span><strong>5.0 Google rating</strong> · 6 reviews</span></div>
+</div>
+<div class="machine-visual" role="img" aria-label="Stylized illustration of industrial CNC machinery"><div class="blueprint"></div><div class="glow"></div><div class="cnc"><div class="table"></div></div><div class="visual-label"><b>RJ / CNC</b> &nbsp; PORT RICHEY, FL</div></div>
+</div></section>
+<div class="strip"><div class="wrap strip-grid">
+<div class="strip-item"><b>CNC MACHINE SHOP</b><span>Machining business in Port Richey, Florida</span></div>
+<div class="strip-item"><b>QUALITY-FOCUSED SERVICE</b><span>Customer reviews highlight quality and service</span></div>
+<div class="strip-item"><b>DIRECT CONTACT</b><span>Talk with the shop about your project</span></div>
+</div></div>
+<section class="content" id="services"><div class="wrap">
+<div class="section-title"><div class="kicker">What brings you here?</div><h2>Let's talk about the part you need made.</h2><p>Every project starts with understanding the requirements. Contact RJ Manufacturing to discuss your application and confirm whether the shop is a fit.</p></div>
+<div class="cap-grid">
+<article class="cap"><span class="num">01 / CNC</span><h3>CNC machining</h3><p>Discuss your machining needs, part details, and project requirements directly with the shop.</p></article>
+<article class="cap"><span class="num">02 / PARTS</span><h3>Custom part inquiries</h3><p>Have a drawing, sample, or idea? Call to discuss what you need and what information the shop requires.</p></article>
+<article class="cap"><span class="num">03 / SERVICE</span><h3>Talk through your project</h3><p>Get in touch with questions about fit, timing, pricing, and the next steps for your job.</p></article>
+</div>
+</div></section>
+<section class="content" id="about" style="background:#0e1720;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap split">
+<div class="quality-panel"><div class="big">5.0<span style="font-size:35px">★</span></div><p>Google rating based on 6 customer reviews, according to the business listing supplied.</p><div class="quote">“Great place to get quality parts!”<small>Customer review excerpt</small></div></div>
+<div><div class="kicker">A local machine shop</div><div class="section-title" style="margin:15px 0 0"><h2>Good work earns trust.</h2><p>Customers reviewing RJ Manufacturing mention quality parts, affordable machining, and helpful customer service. If you have a project in mind, reach out and start a conversation.</p></div><div style="margin-top:26px"><a class="btn" href="tel:+18134770947">Call (813) 477-0947 ↗</a></div></div>
+</div></section>
+<section class="content info" id="contact"><div class="wrap info-grid">
+<div><div class="kicker">Get in touch</div><div class="section-title" style="margin:15px 0 0"><h2>Have a project to discuss?</h2><p>Call RJ Manufacturing to talk about your machining requirements. Confirm current hours and availability directly with the shop.</p></div><div style="margin-top:25px"><a class="btn" href="tel:+18134770947">Call the shop ↗</a></div></div>
+<div class="contact-card">
+<div class="contact-row"><small>Business</small>RJ Manufacturing – CNC Machine Shop</div>
+<div class="contact-row"><small>Phone</small><a href="tel:+18134770947">(813) 477-0947</a></div>
+<div class="contact-row"><small>Address</small>8618 Oreto Dr, Port Richey, FL 34668</div>
+<div class="contact-row"><small>Google listing</small><a href="https://www.google.com/maps/search/?api=1&query=RJ+Manufacturing+CNC+Machine+Shop+8618+Oreto+Dr+Port+Richey+FL" target="_blank" rel="noopener">View directions ↗</a></div>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap"><span><b>RJ MANUFACTURING</b> · CNC MACHINE SHOP</span><span>Website concept · Port Richey, Florida</span></div></footer>
+</body></html>
